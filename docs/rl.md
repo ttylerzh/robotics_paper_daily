@@ -3,7 +3,7 @@ layout: default
 title: "RL"
 ---
 
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 > Usage instructions: [here]({{ site.baseurl }}/README.html#usage)
 
 <style>.paper-nav{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0 1.25rem 0}.paper-nav a{border:1px solid #d0d7de;border-radius:999px;padding:.32rem .7rem;text-decoration:none;color:#24292f;background:#fff;font-size:.92rem}.paper-nav a.active{background:#0969da;color:#fff;border-color:#0969da}</style>
@@ -20,6 +20,7 @@ title: "RL"
 
 | Publish Date | Title & Abstract | Authors | Links |
 |:---------|:-----------------------|:---------|:------|
+| **2026-12-11** | **Sim-to-Real Policy Repair using Weight-Space Programming** `RL` `Dexterous`<br>Sim-to-real transfer remains a critical challenge in reinforcement learning for robotics. When policies that perform reliably in simulation fail in the real world, practitioners typically must retrain with modified simulator physics or finetune directly on the robot. Both paths demand heavy engineering effort, and real-world finetuning is often impractical or unsafe. Our hypothesis is that these... | Joni Pajarinen Team | [ArXiv](http://arxiv.org/abs/2612.17806) |
 | **2026-12-10** | **L2M-RC: Calibration-Free Language-to-Motion Control under Hardware Variation via Residual Reinforcement Learning** `RL`<br>Natural language provides an intuitive robot-command interface, but a language-derived command is useful only if a low-level controller realizes it consistently across nominally identical differential-drive robots. Manufacturing, wear, and wheel flex introduce per-robot variation in effective wheel geometry and wheel-ground contact. Consequently, a nominal differential-drive controller can... | Jueming Hu Team | [ArXiv](http://arxiv.org/abs/2612.17077) |
 | **2026-12-10** | **Enhancing Reinforcement Learning for Autonomous Driving with Outcome-Related Reward Shaping** `RL`<br>Designing effective reward functions for autonomous driving remains a major challenge since high-level human driving concepts are difficult to translate into precise numerical signals. While current approaches attempt to address this using expert-designed rewards or semantic signals from language models, these approximations often fail to align with the actual physical outcomes of the driving... | Lei Ma Team | [ArXiv](http://arxiv.org/abs/2612.16215) |
 | **2026-12-08** | **Execution-Constrained Action-Chunk Learning for Few-Episode Quadruped Locomotion Adaptation** `RL`<br>Frozen quadruped locomotion stacks fail at localized contact phases under unmodeled terrain or payload mismatch. Adapting them on-site within 4-12 episodes via flat residual reinforcement learning (RL) perturbs Generation-0 behavior, triggers actuator slew limits, and breaks execution-attribution consistency and auditability under runtime safety filtering. We separate this problem into two... | Yumu Wang | [ArXiv](http://arxiv.org/abs/2612.13137) |
