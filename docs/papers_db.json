@@ -108348,48 +108348,6 @@
     "source": "arxiv",
     "venue": ""
   },
-  "arxiv:2611.34912": {
-    "arxiv_id": "2611.34912",
-    "title": "LiveVAE: Causal Window Attention Makes Efficient Streaming Video VAE",
-    "abstract": "While video diffusion models have grown faster and increasingly streamable, the video VAE remains a primary latency bottleneck across interactive generation and editing pipelines. Existing VAEs and their acceleration methods rely mainly on heavy convolutions or full frame attention, and most focus only on decoding, leaving encoding costly for streaming conditional generation and editing. This raises a natural question: Do video VAE encoding and decoding actually require such global spatiotemporal modeling? By analyzing the effective receptive fields of pretrained video VAEs, we find that both encoding and decoding a patch rely almost entirely on its spatial and temporal neighbors. To exploit this strong locality, we introduce LiveVAE, a streaming encoder and decoder built on causal window attention, which cuts per frame compute while keeping the temporal KV cache bounded for streaming. Decoupled encoder/decoder distillation followed by joint finetuning preserves the pretrained latent space, making LiveVAE a drop-in replacement for the original VAE. On MiniMax-H3, LiveVAE achieves 5.2-6.2x faster encoding and 3.0-3.3x faster decoding than the official VAE with higher PSNR. Paired with our dedicated inference infrastructure, LiveVAE pushes the speedup to 13.4x with almost no quality loss. Code and models will be released.",
-    "authors": "Jiachen An, Sijie Zhao, Le Li, Hongyu Liu, Zhiyuan Li, Tianyu Yang, Xiaoyu Kong, Xunliang Cai, Yong Zhang, Chi-Man Pun, Xiaoming Wei, Xiaodong Cun",
-    "publish_date": "2026-11-25",
-    "arxiv_url": "http://arxiv.org/abs/2611.34912",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 29,
-    "score": 27,
-    "paper_id": "arxiv:2611.34912",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2611.34929": {
-    "arxiv_id": "2611.34929",
-    "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
-    "abstract": "Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. However, existing approaches largely rely on latent diffusion models, whose compressed representations and VAE-based reconstruction introduce a mismatch with the high-frequency precision required for matting. We present PixelMatte, a framework that adapts pretrained pixel-space diffusion transformers for high-fidelity image matting. We show that strong image-conditioned matting capabilities can be acquired even from a pure text-to-image model without paired image-to-image pretraining. Our approach reuses the backbone's native patch embedding to jointly process the input image, trimap, and noisy alpha matte as spatially aligned tokens, enabling direct pixel-space prediction without additional condition encoders or adapters. With pixel-accurate synthetic supervision and real-image fine-tuning, PixelMatte predicts alpha mattes in a single forward pass. Two lightweight calibration modules, LayerShift and High-Pass Refiner, further improve regional opacity accuracy and boundary fidelity. Experiments across four benchmarks and two distinct pixel diffusion backbones demonstrate substantial improvements over existing methods, reducing SAD and gradient errors by 24-44% relative to RenderMatte on P3M-500-NP and AM-2K, while achieving competitive performance on AIM-500 and RenderMatte-2K. These results demonstrate the effectiveness of pixel-space generative priors for precision-sensitive image matting. Project page: https://white-yc.github.io/pixelmatte/.",
-    "authors": "Baihan Yang, Xin Lin, Yufan Wei, Baiang Li, Yuheng Liu, Juanxi Tian, Xiaohui Xie, Truong Nguyen",
-    "publish_date": "2026-11-25",
-    "arxiv_url": "http://arxiv.org/abs/2611.34929",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 32,
-    "score": 24,
-    "paper_id": "arxiv:2611.34929",
-    "source": "arxiv",
-    "venue": ""
-  },
   "arxiv:2611.34941": {
     "arxiv_id": "2611.34941",
     "title": "Improving and Expanding Video Editing Capabilities Without Videos",
@@ -108429,27 +108387,6 @@
     "hf_rank": 43,
     "score": 13,
     "paper_id": "arxiv:2611.34939",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2611.34923": {
-    "arxiv_id": "2611.34923",
-    "title": "Mixture-of-Loops Transformer",
-    "abstract": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse across depths and loops. Under loop residual, MoLT-R retains the residual stream and reads local KV across loops for expressivity. Under loop KV, MoLT-KV instead restarts from embeddings and reads current-loop local KV with preceding-loop memory KV at earlier positions for efficiency. MoLT-KV eliminates same-position cross-loop dependence and, paired with loop forcing for parallel training, unlocks single-traversal Mixture-of-Loops (MoL) decoding beyond the training loop horizon. To balance efficiency and quality, we introduce U-shaped MoLT (U-MoLT), which separates memory construction from prediction readout and skips unused decoder traversals without changing predictions. In 400B-token pretraining, U-MoLT outperforms OLMo3 across 700M/1.5B dense and 3B MoE models, achieving 1.7x validation cross-entropy (CE) token efficiency at 700M while improving 3B MoE 10-domain perplexity by 0.75 and 10-task accuracy by 2.1 percentage points. In 100B-token continued pretraining of Qwen3.5-0.8B-Base, our U-MoLT adaptation lowers CE on all 11 domains over the matched baseline with 1.4x mean token efficiency. At inference, U-MoLT with MoL-Hybrid-2 matches non-looped OLMo3 latency at 996.6 vs. 1,000.6 ms on S-size (~113M) models. Code is available at https://github.com/hustvl/MoLT",
-    "authors": "Lianghui Zhu, Shijie Wang, Xinggang Wang, Jinze Bai, Bo Wang, Xiang Bai",
-    "publish_date": "2026-11-25",
-    "arxiv_url": "http://arxiv.org/abs/2611.34923",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 26,
-    "score": 4,
-    "paper_id": "arxiv:2611.34923",
     "source": "arxiv",
     "venue": ""
   },
@@ -109848,27 +109785,6 @@
     "hf_rank": 49,
     "score": 23,
     "paper_id": "arxiv:2611.35051",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2611.34920": {
-    "arxiv_id": "2611.34920",
-    "title": "$μ$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
-    "abstract": "Voice agents in shared spaces must satisfy interdependent multi-user requests while upholding per-user authority, privacy, and task constraints. Existing evaluations offer limited coverage when participants react throughout a session. We introduce $μ$-Bench, a benchmark for joint task completion in closed-loop, full-duplex multi-user voice interaction. Simulated participants act from isolated profiles of goals, knowledge, and permissions, adapting to the agent's speech and tool outcomes. Across 20 domains, 100 scenarios vary group size, acoustics, and follow-up demands to form 800 cases (408 tool-augmented, 392 tool-free). Joint Task Success (JTS) requires all user goals, privacy boundaries, and terminal states to hold jointly, while Pure JTS further disallows unauthorized tool calls; Attribution, Threading, and Coordination (ATC) diagnostics localize failures. Across 13 voice agents, proprietary systems peak at 62.24\\% tool-free and 65.44\\% tool-augmented success, while open-weight models remain below 20\\%. ATC diagnostics show that open-weight models lag primarily in multi-turn attribution and threading, and controlled contrasts reveal that larger groups consistently degrade joint task success across capable systems. By coupling reactive multi-user simulation with verifiable session-level outcomes, $μ$-Bench provides a rigorous testbed for shared voice agents.",
-    "authors": "Qihao Lin, Guanxu Chen, Shuhang Zheng, Xiaoya Lu, Jingyi Yang, Terumi Chiba, Wenyi Yu, Chao Zhang, Zhuan Shi, Jing Shao",
-    "publish_date": "2026-11-25",
-    "arxiv_url": "http://arxiv.org/abs/2611.34920",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 50,
-    "score": 22,
-    "paper_id": "arxiv:2611.34920",
     "source": "arxiv",
     "venue": ""
   },
@@ -132000,7 +131916,7 @@
       "World Model",
       "EGO Policy"
     ],
-    "hf_rank": 35,
+    "hf_rank": 40,
     "score": 10,
     "paper_id": "arxiv:2612.26425",
     "source": "arxiv",
@@ -133776,7 +133692,7 @@
       "Dexterous",
       "Manipulation"
     ],
-    "hf_rank": 34,
+    "hf_rank": 39,
     "score": 20,
     "paper_id": "arxiv:2612.28983",
     "source": "arxiv",
@@ -133877,7 +133793,7 @@
     "matched_categories": [
       "Dexterous"
     ],
-    "hf_rank": 9,
+    "hf_rank": 14,
     "score": 10,
     "paper_id": "arxiv:2612.28870",
     "source": "arxiv",
@@ -134970,7 +134886,7 @@
       "VLA",
       "World Model"
     ],
-    "hf_rank": 32,
+    "hf_rank": 37,
     "score": 30,
     "paper_id": "arxiv:2612.29037",
     "source": "arxiv",
@@ -135293,7 +135209,7 @@
     "matched_categories": [
       "World Model"
     ],
-    "hf_rank": 38,
+    "hf_rank": 43,
     "score": 20,
     "paper_id": "arxiv:2612.28590",
     "source": "arxiv",
@@ -135411,7 +135327,7 @@
     "matched_categories": [
       "Dexterous"
     ],
-    "hf_rank": null,
+    "hf_rank": 5,
     "score": 0,
     "paper_id": "arxiv:2612.29393",
     "source": "arxiv",
@@ -135793,7 +135709,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 1,
+    "hf_rank": 6,
     "score": 29,
     "paper_id": "arxiv:2612.25628",
     "source": "arxiv",
@@ -135814,7 +135730,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 2,
+    "hf_rank": 7,
     "score": 28,
     "paper_id": "arxiv:2612.29367",
     "source": "arxiv",
@@ -135835,7 +135751,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 3,
+    "hf_rank": 8,
     "score": 27,
     "paper_id": "arxiv:2612.28528",
     "source": "arxiv",
@@ -135856,7 +135772,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 4,
+    "hf_rank": 9,
     "score": 26,
     "paper_id": "arxiv:2612.28106",
     "source": "arxiv",
@@ -135877,7 +135793,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 5,
+    "hf_rank": 10,
     "score": 25,
     "paper_id": "arxiv:2612.29445",
     "source": "arxiv",
@@ -135898,7 +135814,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 6,
+    "hf_rank": 11,
     "score": 24,
     "paper_id": "arxiv:2612.28814",
     "source": "arxiv",
@@ -136507,7 +136423,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 42,
+    "hf_rank": 47,
     "score": 0,
     "paper_id": "arxiv:2612.29142",
     "source": "arxiv",
@@ -136528,7 +136444,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 43,
+    "hf_rank": 48,
     "score": 0,
     "paper_id": "arxiv:2612.29072",
     "source": "arxiv",
@@ -136549,7 +136465,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 44,
+    "hf_rank": 49,
     "score": 0,
     "paper_id": "arxiv:2612.22854",
     "source": "arxiv",
@@ -136570,9 +136486,93 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 45,
+    "hf_rank": 50,
     "score": 0,
     "paper_id": "arxiv:2612.21511",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.23707": {
+    "arxiv_id": "2612.23707",
+    "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety",
+    "abstract": "Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement learning (RL) on multi-turn games. In our default variant, PARRY-Shared, the attacker is a low-rank adapter on the defender's current weights, allowing it to co-evolve with the defender, with the guarantee that attacker gradients never alter the defender's weights. A turn-level guard reward with a discounted reward-to-go penalizes the early concessions that enable a later jailbreak, and a trajectory-level LLM judge penalizes over-refusal. Against X-Teaming, an adaptive multi-turn attack framework whose conversations are more than twice as long as our training games, PARRY-Shared reduces attack success rates by 31 to 47 percentage points across Qwen3-8B, Qwen3.5-9B, and Qwen3.8-27B while preserving general capability and the benign answer rate. It substantially outperforms single-turn adversarial RL and multi-turn supervised fine-tuning baselines, establishing a new state of the art in multi-turn safety as measured by X-Teaming. These results show that online self-play can train robustness to adaptive multi-turn attacks without pre-collected attack conversations or a more capable attacker model.",
+    "authors": "Mickel Liu, Arman Zharmagambetov, Liwei Jiang, Jacqueline He, Luke Zettlemoyer, Natasha Jaques",
+    "publish_date": "2026-12-15",
+    "arxiv_url": "http://arxiv.org/abs/2612.23707",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 1,
+    "score": 29,
+    "paper_id": "arxiv:2612.23707",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.22924": {
+    "arxiv_id": "2612.22924",
+    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+    "abstract": "Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-training. Perspective renders become empty when the camera leaves the input field of view, but 360° renders tend to keep the reconstructed points in view and thus continue to guide Surround. As the renders are sparse and lack appearance detail, Surround also takes the input images as context. We further distill Surround into a few-step autoregressive generator that streams long 360° video at up to 6.8 frames per second. Surround outperforms perspective NVS methods as well as a perspective version of itself, and produces temporally consistent videos, which we attribute to generating the whole scene at once. It also surpasses existing 360° generative methods in video quality and camera control, and its videos yield better 3D Gaussian Splatting reconstructions than those of perspective methods.",
+    "authors": "Khiem Vuong, Nikhil Keetha, Johannes Schönberger, Lorenzo Bertoni, Christian Richardt, Samuel Rota Bulò, Deva Ramanan, Srinivasa Narasimhan, Peter Kontschieder, Peter Hedman",
+    "publish_date": "2026-12-14",
+    "arxiv_url": "http://arxiv.org/abs/2612.22924",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 2,
+    "score": 28,
+    "paper_id": "arxiv:2612.22924",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.27739": {
+    "arxiv_id": "2612.27739",
+    "title": "BSM Atlas: Forces and Matter Beyond the Standard Model",
+    "abstract": "Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers' titles and abstracts associates 53.5% of theories with at most one problem and 90.0% with at most one mechanism. The common entry format makes the atlas easy to extend with further calculations; as examples, we derive perturbative anomaly equations and count renormalizable operators. Individual theories beyond the Standard Model (BSM) usually play a secondary role in particle physics, in part because we can write down far more of them than we have time to study in detail. With AI, it may become possible to systematically work out what each one predicts and compare whole families of theories with experiment. The prospect that AI could make charting the space of theories at scale both feasible and important motivates our atlas. We outline how the atlas could support AI-assisted BSM phenomenology, reinforcement learning in BSM theory space, simulation-based inference of forces and matter, and a benchmark for AI models.",
+    "authors": "Davi Bastos Costa, James Evans, Chenhao Tan",
+    "publish_date": "2026-12-17",
+    "arxiv_url": "http://arxiv.org/abs/2612.27739",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 3,
+    "score": 27,
+    "paper_id": "arxiv:2612.27739",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.28290": {
+    "arxiv_id": "2612.28290",
+    "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+    "abstract": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge question difficulty. We propose two synthesis loops for different training stages. A high-throughput loop screens drafts in batches, while a verification-guided loop checks each clue against its source. We use easier questions from the first loop for a cold start with SFT, then use asynchronous RL on harder questions. During RL, our outcome-gated reward credits only correct answers, based on how fully the final report covers graph-derived claims and how well context compression preserves those supported by evidence gathered so far. On our internal evaluation set, the first RL round raises accuracy from 46.8% after SFT to 69.6%. After the updated policy guides further synthesis, a second RL round brings it to 73.1%. Cirrus-Search-35B achieves 95.5% on fixed-corpus BrowseComp-Plus. With live search, it scores 85.6% on BrowseComp, 55.4% on text-only HLE with tools, and 88.0% on DeepSearchQA, placing it among the leading search agents with at most 35B parameters. Its multi-agent configuration, Cirrus-Search-35B-M, raises these scores to 89.1%, 59.4%, and 90.9%, respectively, rivaling many frontier models.",
+    "authors": "Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu, Pan Li, Ting Yu",
+    "publish_date": "2026-12-17",
+    "arxiv_url": "http://arxiv.org/abs/2612.28290",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 4,
+    "score": 26,
+    "paper_id": "arxiv:2612.28290",
     "source": "arxiv",
     "venue": ""
   }
