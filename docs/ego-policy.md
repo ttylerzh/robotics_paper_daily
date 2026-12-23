@@ -3,7 +3,7 @@ layout: default
 title: "EGO Policy"
 ---
 
-## Updated on 2026.12.22
+## Updated on 2026.12.23
 > Usage instructions: [here]({{ site.baseurl }}/README.html#usage)
 
 <style>.paper-nav{display:flex;flex-wrap:wrap;gap:.45rem;margin:1rem 0 1.25rem 0}.paper-nav a{border:1px solid #d0d7de;border-radius:999px;padding:.32rem .7rem;text-decoration:none;color:#24292f;background:#fff;font-size:.92rem}.paper-nav a.active{background:#0969da;color:#fff;border-color:#0969da}</style>
@@ -20,6 +20,7 @@ title: "EGO Policy"
 
 | Publish Date | Title & Abstract | Authors | Links |
 |:---------|:-----------------------|:---------|:------|
+| **2026-12-22** | **Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation** `EGO Policy` `Dexterous`<br>Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile... | Kai Zhu Team | [ArXiv](http://arxiv.org/abs/2612.37032) |
 | **2026-12-21** | **LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents** `VLA` `EGO Policy`<br>Robot-use agents (RUAs) use vision-language models (VLMs) to write manipulation code, but run open-loop once motion starts, leaving robots blind to disturbances and deaf to speech. Existing work leaves this gap open: faster planners stay open-loop, prior monitors emit bare stops or couple to VLAs, and reactive policies need end-to-end retraining instead of wrapping modular planners. Making... | Xinyu Chen Team | [ArXiv](http://arxiv.org/abs/2612.34811) / [Web](https://github.com/boss-server-ops/LiveRUA) |
 | **2026-12-21** | **PRIME: Predictive Real-Time Inertial Motion Estimation** `EGO Policy`<br>Recent learning-based Inertial Measurement Unit (IMU) estimators reconstruct motion over already-observed intervals, whereas dense forecasting of future platform ego-motion remains less explored. We introduce PRIME, a single-pass dense inertial forecaster that maps a 1 s observed IMU window to the subsequent 1 s linear-velocity sequence (100 samples), together with auxiliary angular-rate... | Dongsoo Han Team | [ArXiv](http://arxiv.org/abs/2612.34875) |
 | **2026-12-19** | **Tactile World Models for Robotic Grasping and Manipulation** `World Model` `EGO Policy`<br>The value of a tactile world model lies in its ability to anticipate the physical consequences of an action while those consequences can still be altered. This review examines action-conditioned contact prediction in robotic grasping and manipulation, relating the prediction problem to mechanical observability, interactive estimation, sensor dynamics and feedback control. Unlike a tactile... | Mohsen Kaboli | [ArXiv](http://arxiv.org/abs/2612.32297) |
