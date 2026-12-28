@@ -109540,48 +109540,6 @@
     "source": "arxiv",
     "venue": ""
   },
-  "arxiv:2612.07628": {
-    "arxiv_id": "2612.07628",
-    "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-    "abstract": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model recalls the Pokémon chosen at the start (the partner) and starts story events consistent with past gameplay. Using this benchmark, we find that standard training fails on long-context game logic and propose PokéWorld, a three-stage training recipe: (1) pretraining on short clips, (2) stateful training and (3) paired rollout training. Stateful training carries the model's state through whole playthroughs to train recall of past facts, and paired rollout training teaches their use in story events by letting it continue from its own frames after two histories that require different outcomes. In closed-loop tests initialized from recorded history, our recipe improves partner recall from 31% to 91% and the history score from 1% to 86%, compared with standard training of the same backbone on the same data and training ticks. We also provide extensive analyses, probing how game logic evolves inside the model.",
-    "authors": "Minhyuk Hwang, Joonghyuk Shin, Jaesik Park",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.07628",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 43,
-    "score": 23,
-    "paper_id": "arxiv:2612.07628",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2612.07890": {
-    "arxiv_id": "2612.07890",
-    "title": "CodeV: Taming Video Generation via Agentic Coding",
-    "abstract": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.",
-    "authors": "Longbin Ji, Wenxue Li, Kaifei Wang, Yujia Zhang, Jiaqi Xu, Songlian Li, Xiaodi Li, Le Wang, Quande Liu, Xi Chen",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.07890",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 46,
-    "score": 20,
-    "paper_id": "arxiv:2612.07890",
-    "source": "arxiv",
-    "venue": ""
-  },
   "arxiv:2612.06973": {
     "arxiv_id": "2612.06973",
     "title": "SHARP: Surgical Hybrid Asymmetric Residual Policy with Visuomotor Reinforcement Learning",
@@ -109625,69 +109583,6 @@
     "hf_rank": null,
     "score": 10,
     "paper_id": "arxiv:2612.06391",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2612.07598": {
-    "arxiv_id": "2612.07598",
-    "title": "Out of Book: Predicting Human Chess Moves When Opening Theory Disappears",
-    "abstract": "Models trained on millions of online chess games can predict which move a human player of a given rating will choose. Standard chess, however, rewards memorization of opening theory, making it unclear how well these models generalize beyond familiar openings. We study this question in Chess960, a variant that randomizes the starting position of the pieces behind the pawns, reducing the usefulness of memorized opening lines. This setting allows us to examine whether better in-distribution prediction translates into better zero-shot transfer and adaptation. Comparing the same Lichess players in both variants, we find that Maia-3 predicts Chess960 moves markedly worse, with perplexity 1.6 to 1.9 times as high. Larger versions of the model predict standard chess better but Chess960 worse. This reversal is concentrated in the first 10 plies (five moves by each player), which standard evaluations exclude. Despite poorer zero-shot transfer, larger models adapt better: the largest model, fine-tuned on 256 Chess960 training games, outperforms the smallest model, fine-tuned on 65,536 games. Improvements extend to new players and previously unseen starting positions, with little loss in standard chess prediction. We introduce held-out test sets as a benchmark for human-move prediction beyond familiar openings.",
-    "authors": "Maria Rigaki, Sebastian Garcia",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.07598",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 6,
-    "score": 24,
-    "paper_id": "arxiv:2612.07598",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2612.07857": {
-    "arxiv_id": "2612.07857",
-    "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
-    "abstract": "Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothing else, no data was poisoned, and yet agents that learned came to release more policy-denied data to requesters whose authorization context they had never learned from. On six open models from 7B to 32B parameters, six generations of learning multiplied these releases by 1.7 to 3.2, and 59% to 79% of the final increase was already there after the first consolidation into memory notes.   We trace the increase to the missing scope. Each learned artifact can be bound to the policy key of the episode it came from (authenticated role, declared purpose, consent state); a derived artifact inherits the intersection of its parents' labels, and the selector filters by label before it ranks. At any key the agent never learned at, its prompt is then the pre-learning prompt by construction: confined agents matched the pre-learning agent in all 3,672 comparisons outside the learned keys. Switching the filter off with the learned libraries unchanged brought the increase back, and writing each artifact's scope into the prompt without enforcing it removed only 30% and 64% of it. Two preregistered studies (1,280 learning lineages) establish these results on two primary models; follow-up runs extend them to larger models and to real records from MIMIC-IV and the PKDD'99 bank data.   Confinement gives up transfer of lessons across contexts: raw task completion was two to eight points lower than with unconfined learning. Counting only tasks completed without a denied release, confined learning did as well or better on both primary models.",
-    "authors": "Faouzi El Yagoubi, Alejandro Quintero, Ranwa Al Mallah",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.07857",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 10,
-    "score": 20,
-    "paper_id": "arxiv:2612.07857",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2612.07718": {
-    "arxiv_id": "2612.07718",
-    "title": "The Style of Thinking: Linguistic Fingerprints of Reasoning Traces",
-    "abstract": "Reasoning models generate extended chains of thought before producing a final answer, yet little is known about how linguistic characteristics model the style of thinking. We introduce a framework to extract the linguistic fingerprints of reasoning traces produced by seven thinking LLMs across three model families and four reasoning benchmarks, using morpho-syntactic, syntactic, and lexical features. We find that models exhibit distinct linguistic styles, whose distinctiveness decreases with model scale and is negatively associated with model accuracy. Comparing successful and unsuccessful traces reveals linguistic features of reasoning style shared across models and benchmarks, including differences in trace length, discourse markers, and expressions of uncertainty. These differences are strongest at the beginning and end of the reasoning process, suggesting that the linguistic framing of a problem and the formulation of its final answer are particularly informative about reasoning success.",
-    "authors": "Alessio Miaschi, Cristiano Ciaccio, Felice Dell'Orletta, Giulia Venturi",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.07718",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 11,
-    "score": 19,
-    "paper_id": "arxiv:2612.07718",
     "source": "arxiv",
     "venue": ""
   },
@@ -111292,27 +111187,6 @@
     "source": "arxiv",
     "venue": ""
   },
-  "arxiv:2612.10752": {
-    "arxiv_id": "2612.10752",
-    "title": "Machine-Checked Single-Seed Procedural XOR and Complete Two-Input Boolean Expressivity in Lean 4",
-    "abstract": "Since Minsky and Papert (1969), the exclusive-OR (XOR) parity task has stood as the canonical mathematical obstruction demonstrating that a single affine linear threshold unit achieves at most 3/4 (75%) accuracy without parameterized hidden layers. Preserving that affine impossibility theorem intact, we prove--both formally in the Lean 4 kernel and empirically under continuous Gaussian perturbations--that a single procedural boundary neuron parameterized by one three-scalar coordinate seed $Θ= (c_x, c_y, s)$ over a canonical Quadro ($2\\times 2$) sampling aperture resolves XOR, XNOR, and all 16/16 two-input Boolean functions with zero parameterized hidden layers and zero stored synaptic weight matrices. Using exact dyadic rational arithmetic in $\\mathbb{Q}[i]$ ($H=7$, $R=2$, denominator $64$), our zero-dependency Lean 4 artifact (XorBoundaryProof.lean, Lean 4.21.0) machine-checks 27 theorems with zero sorry, zero warnings, zero custom axioms, and zero trustCompiler reliance, certifying both the 1969 affine obstruction (over $\\mathbb{Z}^4$ and $\\mathbb{Q}^4$) and constructive 3-scalar witnesses for all 16/16 Boolean gates under one globally fixed boundedness predicate ($ψ_7 = 8$, 0 stored threshold bytes; 3 B int8, 12 B float32, 24 B float64). Across 30 Monte Carlo noise batches (12,000 samples/level), a genuine 8-byte SplitMix64 seed on raw float64 bits collapses to 49.50% at $σ=10^{-12}$ (49.87% at $σ=0.15$) and the optimal max-margin affine perceptron ($x_1+x_2>-1$) stays capped at 75.00% / 74.80% / 73.17%, whereas our smooth $R=256$ Quadro neuron (16 B float32 w/$τ$) holds 95.49%, 91.61%, and 86.55% at $σ=0.15, 0.25, 0.35$ (30/30 paired wins, $p_{\\mathrm{Bonf}} \\le 1.03\\times 10^{-5}$). Global scans of 100,000 seeds confirm positive-measure abundance (0.646% log-uniform; 0.209% linear-uniform).",
-    "authors": "Volkan Dagli, Zerrin Dagli, Daghan Dagli",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.10752",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 4,
-    "score": 26,
-    "paper_id": "arxiv:2612.10752",
-    "source": "arxiv",
-    "venue": ""
-  },
   "arxiv:2612.11686": {
     "arxiv_id": "2612.11686",
     "title": "WorldBind: Explicit Correspondence Makes 4D Composition Easy",
@@ -111415,27 +111289,6 @@
     "hf_rank": 11,
     "score": 19,
     "paper_id": "arxiv:2612.10013",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2612.08354": {
-    "arxiv_id": "2612.08354",
-    "title": "What Do Converging Representations Share? A Channel-Theoretic Content Decomposition of Cross-Modal Alignment",
-    "abstract": "The Platonic Representation Hypothesis holds that the representations of models trained on different modalities converge, as scale grows, toward a shared model of reality. The debate has focused on how similar two representations are, leaving open which content the similarity comes from. This study formalizes that question with the channel theory of Barwise and Seligman. Models are defined as components connected by infomorphisms to a common core that represents the world. In this framework, the content that two models can share is shown to be bounded by the content visible in both observations, and decoding a content from both models is shown to be insufficient for it to contribute to alignment. To decompose alignment into content types, a method based on input-level removal and exact Shapley values over 64 subsets is proposed; on controlled data, every intervention is verified by an impossibility certificate. Preregistered experiments between separately trained DINOv2 vision and Qwen2.5 language models on CLEVR-like scenes and on COCO yield the following findings. The observed alignment does not arise from a shared shortcut. Alignment is carried by a narrow slice of content: object size in controlled scenes, and object nouns, which account for 71% of the gain over the caption skeleton, in natural data. Although color is decoded with high accuracy in both modalities, it does not contribute to the alignment of separately trained models. In natural data, the small contribution of color words is independent of the color in the image and persists unchanged on grayscale images. Caption length also affects alignment independently of content, and in the intermediate layers of the language model the variance concentrates in a few dimensions that track length. The results indicate that measured convergence lies in the content that is visible in both observations and varies most in the data.",
-    "authors": "Fatih Kutlu",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.08354",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 13,
-    "score": 17,
-    "paper_id": "arxiv:2612.08354",
     "source": "arxiv",
     "venue": ""
   },
@@ -111817,27 +111670,6 @@
     "source": "arxiv",
     "venue": ""
   },
-  "arxiv:2612.10944": {
-    "arxiv_id": "2612.10944",
-    "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
-    "abstract": "World action models (WAMs) provide temporal supervision for robot control by predicting how observations evolve in demonstrations. Existing approaches, however, commonly predict targets in a fixed visual representation space, or rely on costly sampling-based planning over visual goals rather than direct language-guided control. We introduce JAM, a Joint-Embedding Predictive Action Model for multi-view, language-guided robot control that encodes each observation into a single state token for causal modeling over the observation history. Trained end-to-end with transition and action losses, JAM learns a single representation for both dynamics and control. Within this embedding space, the shared causal predictor serves as both a world model and a control policy. Given an action segment, it forecasts the next state transition; given a language instruction, it jointly generates an action chunk and predicts the resulting state change. At deployment, our 0.09B policy generates action chunks in closed loop from RGB observations and language instructions, without proprioceptive input. With a single forward pass per chunk, it runs 10.1x and 20.1x faster than pi0.5 and Fast-WAM, respectively, while achieving 98.4% average success on LIBERO. On RoboTwin 2.0, a 0.37B variant reaches 84.64% average success.",
-    "authors": "Yanxu Meng, Yibin Yan, Ya Zhang, Weidi Xie",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.10944",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 41,
-    "score": 0,
-    "paper_id": "arxiv:2612.10944",
-    "source": "arxiv",
-    "venue": ""
-  },
   "arxiv:2612.10041": {
     "arxiv_id": "2612.10041",
     "title": "Bielik 11B v3.2: Multilingual Continual Pre-training and Post-training for European Languages",
@@ -111877,27 +111709,6 @@
     "hf_rank": 43,
     "score": 0,
     "paper_id": "arxiv:2612.11533",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2612.10935": {
-    "arxiv_id": "2612.10935",
-    "title": "ManyUp: Multi-View Any Feature Upsampling",
-    "abstract": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. Learning correspondences implicitly via all-to-all cross-view attention scales poorly to dense pixel queries and tends to overfit to a specific backbone. Instead, we use dense 3D pointmaps readily available from geometric foundation models as an explicit geometric bridge across views. Specifically, ManyUp extends the local 2D window attention to a multi-view 3D neighborhood, in which each high-resolution pixel query attends to its $K$ nearest 3D patches across all views. Trained once, ManyUp generalizes zero-shot to unseen VFMs while preserving their native feature spaces. Across 2D and 3D tasks including open-vocabulary segmentation, mask transfer, part segmentation, part-aware grasping, and robot manipulation policy learning, ManyUp consistently outperforms prior upsampling and lifting baselines, and matches or surpasses recent self-supervised 3D foundation models under 3D linear probing.",
-    "authors": "Hyeonseo Yu, Hyunah Ko, Mungyeom Kim, Jaewoo Jung, Honggyu An, Minseop Kwak, Jisang Han, Yeji Choi, Minkyeong Jeon, Seungryong Kim",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.10935",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 44,
-    "score": 0,
-    "paper_id": "arxiv:2612.10935",
     "source": "arxiv",
     "venue": ""
   },
@@ -113234,27 +113045,6 @@
     "hf_rank": 16,
     "score": 26,
     "paper_id": "arxiv:2612.11698",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2612.08251": {
-    "arxiv_id": "2612.08251",
-    "title": "Off-Policy Hindsight Distillation",
-    "abstract": "Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak learning signal on long, multi-turn agentic tasks. On-policy distillation (OPD) supplies a dense, per-token signal from a teacher's log-probabilities. However, it requires a teacher trained in a separate run and a second set of student rollouts, roughly doubling training cost. We propose Off-Policy Hindsight Distillation (OPHD), which obtains a dense signal within a single GRPO run. A teacher trains with GRPO as usual, while the student generates no rollouts of its own and instead replays the teacher's batches in order, with importance weighting to correct for the off-policy data. At fixed intervals, the teacher checkpoint is frozen as a look-ahead teacher that has already trained on the batches the student replays. This teacher scores every token with a bounded, normalized advantage that can train the student on its own or shape the verifiable task reward without reversing its sign. We extend the method to multiple domains (MOPHD), with one online teacher per domain. On Qwen3-8B across instruction following, search QA, and $τ^2$-bench, MOPHD improves mean accuracy by +3.2 points (9% relative) over GRPO and +2.0 points (5% relative) over multi-teacher OPD, at 1.15x GRPO's training time versus 1.99x for MOPD. With a single teacher, verifier-shaped OPHD improves $τ^2$-bench multi-turn tool use by +8.5 points (28% relative) over GRPO in mixed-domain training at 1.19x its cost, and by +5.5 points (16% relative) in single-domain training at 1.24x its cost. OPHD is a drop-in replacement for GRPO that requires no pre-trained teacher to get dense rewards.",
-    "authors": "Sarthak Harne, Yash Pandya, Akshay Nambi",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.08251",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 17,
-    "score": 25,
-    "paper_id": "arxiv:2612.08251",
     "source": "arxiv",
     "venue": ""
   },
@@ -116648,27 +116438,6 @@
     "source": "arxiv",
     "venue": ""
   },
-  "arxiv:2612.08438": {
-    "arxiv_id": "2612.08438",
-    "title": "GeoFix: Repairing Sparse-View 3DGS Renders with Multi-View Geometric Diffusion",
-    "abstract": "Sparse-view 3D Gaussian splatting (3DGS) renders often suffer from floaters, blur, and missing geometry. Diffusion models adapted to refine 3DGS renders can mitigate such artifacts. However, refiners built on single-view or video diffusion models lack explicit geometric supervision and can hallucinate content inconsistent with the training views. We introduce GeoFix, which instead refines renders in the latent space of a geometric foundation model trained on multi-view 3D reconstruction tasks. This provides a geometry-aware representation for relating the degraded render to the training views. GeoFix also warps all training views into the target camera and uses the resulting pixel-aligned image, together with the nearest training views, to guide refinement. Our approach achieves state-of-the-art performance across a range of metrics and datasets, with the highest PSNR on the held-out DL3DV test set (20.44 vs. 18.13 dB for the best prior method) and on six unseen datasets, with the largest gains on nuScenes (19.89 vs. 17.54 dB) and RealEstate10K (23.36 vs. 21.17 dB).",
-    "authors": "Tanushree Banerjee, Inbum Park, Pranav Asthana, Abhinav Shrivastava, Matthias Zwicker",
-    "publish_date": "2026-12-05",
-    "arxiv_url": "http://arxiv.org/abs/2612.08438",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 28,
-    "score": 2,
-    "paper_id": "arxiv:2612.08438",
-    "source": "arxiv",
-    "venue": ""
-  },
   "arxiv:2612.14001": {
     "arxiv_id": "2612.14001",
     "title": "Rare but Sufficient: Extremely Sparse Native Supports in Frozen Vision Representations",
@@ -117002,27 +116771,6 @@
     "hf_rank": 7,
     "score": 29,
     "paper_id": "arxiv:2612.09231",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2612.08451": {
-    "arxiv_id": "2612.08451",
-    "title": "EffiMem: Efficient Multimodal Agent Memory through Joint Fidelity and Cache Optimization",
-    "abstract": "Multimodal agents rely on historical visual observations to support long-horizon decisions, yet retaining such evidence incurs growing context, key-value (KV) cache, and execution costs. Effective memory management must preserve decision-relevant information at appropriate fidelity while accounting for the cost of updating cached history. We introduce EffiMem, a framework that integrates compression-conditioned visual adaptation, loss-guided memory allocation, and cache-aware execution. EffiMem supports multiple historical representation levels, jointly optimizes memory fidelity and rewrite boundaries according to predicted decision loss and serving cost, and consolidates memory updates through shared suffix reconstruction. Across AndroTMem-Bench and MMLongBench-Doc, our fixed-batch memory controller matches or improves upon performance using the full history while reducing execution time by 61-87%, with additional savings in resident KV usage and uncached computation. Joint planning further reduces historical memory tokens by 50.2% and uncached computation by 57.1% relative to fixed-batch control, with comparable GUI completion. Our results establish that jointly optimizing memory fidelity and cache-aware execution is an effective approach to reducing the cost of long-horizon multimodal agents while preserving task performance.",
-    "authors": "Hongjun Liu, Shuyu Chen, Kaiser Sun, Ruohao Li, Chen Zhao",
-    "publish_date": "2026-12-05",
-    "arxiv_url": "http://arxiv.org/abs/2612.08451",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 8,
-    "score": 28,
-    "paper_id": "arxiv:2612.08451",
     "source": "arxiv",
     "venue": ""
   },
@@ -122629,27 +122377,6 @@
     "hf_rank": 15,
     "score": 15,
     "paper_id": "arxiv:2612.24502",
-    "source": "arxiv",
-    "venue": ""
-  },
-  "arxiv:2612.07945": {
-    "arxiv_id": "2612.07945",
-    "title": "CutTex: Sharp Heat Kernel Textures via Learnable Cuts and Heights",
-    "abstract": "Heat Kernel Textures (HKTex) represents mesh appearance directly on the surface using learnable anisotropic heat kernels, avoiding UV seams and parameterization distortion. However, their approximately elliptical footprints and gradually decaying responses leak color across sharp boundaries, resulting in blur and artifacts. HKTex uses signed color residuals to compensate for this leakage, but doing so can trigger chains of compensatory updates among overlapping kernels, propagating errors into surrounding regions; clamping out-of-range RGB values further blocks gradients. We introduce CutTex, which learns a cut line for each kernel to cut away unwanted color influence and capture sharp transitions in text, barcodes, and high-contrast graphics. Instead of signed color residuals, CutTex blends directly learned RGB colors in [0,1]. To retain flexible control over this blend, we introduce learnable virtual heights: higher kernels suppress lower kernels' color contributions, providing layer-like control without changing geometry. We adapt HKTex's optimization to the augmented kernels and store cut parameters only for kernels that use them, limiting storage overhead. Experiments demonstrate improved reconstruction quality on both objects with sharp texture boundaries and general textured objects. Our code is publicly available at https://github.com/lhyfst/CutTex.",
-    "authors": "Heyuan Li, Xiaoning Huang, Shujian Yu, Fan Yang, Xiao Cao, Haolin Liu, Chunchao Guo, Yuda Qiu, Xiaoguang Han",
-    "publish_date": "2026-12-04",
-    "arxiv_url": "http://arxiv.org/abs/2612.07945",
-    "project_url": "",
-    "code_url": "",
-    "pwc_url": "",
-    "framework": "",
-    "matched_keywords": [],
-    "matched_categories": [
-      "HF-Hot"
-    ],
-    "hf_rank": 17,
-    "score": 13,
-    "paper_id": "arxiv:2612.07945",
     "source": "arxiv",
     "venue": ""
   },
@@ -133392,7 +133119,7 @@
       "VLA",
       "HF-Hot"
     ],
-    "hf_rank": 1,
+    "hf_rank": 15,
     "score": 20,
     "paper_id": "arxiv:2612.37610",
     "source": "arxiv",
@@ -136626,7 +136353,7 @@
       "World Model",
       "HF-Hot"
     ],
-    "hf_rank": 30,
+    "hf_rank": 44,
     "score": 10,
     "paper_id": "arxiv:2612.39173",
     "source": "arxiv",
@@ -137868,7 +137595,7 @@
       "Dexterous",
       "Manipulation"
     ],
-    "hf_rank": 8,
+    "hf_rank": 22,
     "score": 20,
     "paper_id": "arxiv:2612.41052",
     "source": "arxiv",
@@ -137963,7 +137690,7 @@
     "matched_categories": [
       "Dexterous"
     ],
-    "hf_rank": 22,
+    "hf_rank": 36,
     "score": 10,
     "paper_id": "arxiv:2612.40954",
     "source": "arxiv",
@@ -138034,7 +137761,7 @@
     "matched_categories": [
       "Dexterous"
     ],
-    "hf_rank": 6,
+    "hf_rank": 20,
     "score": 10,
     "paper_id": "arxiv:2612.40783",
     "source": "arxiv",
@@ -138379,7 +138106,7 @@
       "VLA",
       "World Model"
     ],
-    "hf_rank": 34,
+    "hf_rank": 48,
     "score": 34,
     "paper_id": "arxiv:2612.41454",
     "source": "arxiv",
@@ -138427,7 +138154,7 @@
       "World Model",
       "Manipulation"
     ],
-    "hf_rank": null,
+    "hf_rank": 7,
     "score": 10,
     "paper_id": "arxiv:2612.41448",
     "source": "arxiv",
@@ -138517,7 +138244,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 10,
+    "hf_rank": 24,
     "score": 28,
     "paper_id": "arxiv:2612.38130",
     "source": "arxiv",
@@ -138538,7 +138265,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 11,
+    "hf_rank": 25,
     "score": 27,
     "paper_id": "arxiv:2612.41450",
     "source": "arxiv",
@@ -138559,7 +138286,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 12,
+    "hf_rank": 26,
     "score": 26,
     "paper_id": "arxiv:2612.34295",
     "source": "arxiv",
@@ -138580,7 +138307,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 6,
+    "hf_rank": 27,
     "score": 25,
     "paper_id": "arxiv:2612.34280",
     "source": "arxiv",
@@ -138601,7 +138328,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 7,
+    "hf_rank": 28,
     "score": 24,
     "paper_id": "arxiv:2612.41229",
     "source": "arxiv",
@@ -138622,7 +138349,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 8,
+    "hf_rank": 29,
     "score": 23,
     "paper_id": "arxiv:2612.41084",
     "source": "arxiv",
@@ -138643,7 +138370,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 9,
+    "hf_rank": 30,
     "score": 22,
     "paper_id": "arxiv:2612.37025",
     "source": "arxiv",
@@ -138664,7 +138391,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 10,
+    "hf_rank": 31,
     "score": 21,
     "paper_id": "arxiv:2612.35130",
     "source": "arxiv",
@@ -138685,7 +138412,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 11,
+    "hf_rank": 32,
     "score": 20,
     "paper_id": "arxiv:2612.31909",
     "source": "arxiv",
@@ -138706,7 +138433,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 12,
+    "hf_rank": 33,
     "score": 19,
     "paper_id": "arxiv:2612.40749",
     "source": "arxiv",
@@ -138727,7 +138454,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 13,
+    "hf_rank": 34,
     "score": 18,
     "paper_id": "arxiv:2612.37946",
     "source": "arxiv",
@@ -138748,7 +138475,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 14,
+    "hf_rank": 35,
     "score": 17,
     "paper_id": "arxiv:2612.39025",
     "source": "arxiv",
@@ -138769,7 +138496,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 16,
+    "hf_rank": 37,
     "score": 15,
     "paper_id": "arxiv:2612.37326",
     "source": "arxiv",
@@ -138790,7 +138517,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 24,
+    "hf_rank": 38,
     "score": 14,
     "paper_id": "arxiv:2612.40502",
     "source": "arxiv",
@@ -138811,7 +138538,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 25,
+    "hf_rank": 39,
     "score": 13,
     "paper_id": "arxiv:2612.41432",
     "source": "arxiv",
@@ -138832,7 +138559,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 26,
+    "hf_rank": 40,
     "score": 12,
     "paper_id": "arxiv:2612.41291",
     "source": "arxiv",
@@ -138853,7 +138580,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 27,
+    "hf_rank": 41,
     "score": 11,
     "paper_id": "arxiv:2612.40532",
     "source": "arxiv",
@@ -138874,7 +138601,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 28,
+    "hf_rank": 42,
     "score": 10,
     "paper_id": "arxiv:2612.30876",
     "source": "arxiv",
@@ -138895,7 +138622,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 29,
+    "hf_rank": 43,
     "score": 9,
     "paper_id": "arxiv:2612.41368",
     "source": "arxiv",
@@ -138916,7 +138643,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 31,
+    "hf_rank": 45,
     "score": 7,
     "paper_id": "arxiv:2612.41332",
     "source": "arxiv",
@@ -138937,7 +138664,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 32,
+    "hf_rank": 46,
     "score": 6,
     "paper_id": "arxiv:2612.40097",
     "source": "arxiv",
@@ -138958,7 +138685,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 33,
+    "hf_rank": 47,
     "score": 5,
     "paper_id": "arxiv:2612.41441",
     "source": "arxiv",
@@ -138979,7 +138706,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 28,
+    "hf_rank": 49,
     "score": 3,
     "paper_id": "arxiv:2612.33738",
     "source": "arxiv",
@@ -139000,7 +138727,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 29,
+    "hf_rank": 50,
     "score": 2,
     "paper_id": "arxiv:2612.41443",
     "source": "arxiv",
@@ -139294,7 +139021,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 2,
+    "hf_rank": 16,
     "score": 28,
     "paper_id": "arxiv:2612.41456",
     "source": "arxiv",
@@ -139315,7 +139042,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 3,
+    "hf_rank": 17,
     "score": 27,
     "paper_id": "arxiv:2612.34357",
     "source": "arxiv",
@@ -139336,7 +139063,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 4,
+    "hf_rank": 18,
     "score": 26,
     "paper_id": "arxiv:2612.35525",
     "source": "arxiv",
@@ -139357,7 +139084,7 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 5,
+    "hf_rank": 19,
     "score": 25,
     "paper_id": "arxiv:2612.39241",
     "source": "arxiv",
@@ -139378,9 +139105,282 @@
     "matched_categories": [
       "HF-Hot"
     ],
-    "hf_rank": 7,
+    "hf_rank": 21,
     "score": 23,
     "paper_id": "arxiv:2612.40074",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.40160": {
+    "arxiv_id": "2612.40160",
+    "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+    "abstract": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly precipitation. In practice, stakeholders need hourly estimates of both product bias and uncertainty across the U.S. to make informed decisions and support probabilistic modeling applications. To address this gap, we propose a deep learning framework that generates probabilistic bias corrections of the Multi-Radar Multi-Sensor (MRMS) radar QPE across CONUS at hourly-to-daily timescales. Our proposed product error networks learn to correct diverse and event-specific error sources (overshooting, beam blockage, radar outages) by mapping from auxiliary variables to surface observations. Evaluated during 2025 (a full year of test data), our method enhances both deterministic and probabilistic MRMS skill in the West---reducing hourly mean absolute error by 23.2% while improving probability score by 21.4% compared to established probabilistic models. Our results demonstrate that product error networks enhance the real-world utility of gridded radar rainfall products by correcting systematic biases and generating high-resolution uncertainty estimates, information which is currently unavailable in operations.",
+    "authors": "Levi Harris, Danish Mansoor, Auroop Ganguly",
+    "publish_date": "2026-12-24",
+    "arxiv_url": "http://arxiv.org/abs/2612.40160",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 1,
+    "score": 29,
+    "paper_id": "arxiv:2612.40160",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.38166": {
+    "arxiv_id": "2612.38166",
+    "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+    "abstract": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emphasis. AF-JEV improves same-text stress pairs by +5.2 points over matched replay with no detectable penalty to other skills. Extended to 53 tasks, it matches or outperforms AudioJev, Qwen-Audio-Jev, and Optio-Audio-Jev on all directly comparable benchmark configurations. Experiments on Qwen2-Audio further confirm that PCR is model-agnostic. What is replayed, not only how much, decides whether a JEV model keeps listening.",
+    "authors": "Yang Liu, Yifeng Fan, Li Wan, Yiteng Huang, Florian Pinel, Yong Xu, Jinxi Guo, Surya Appini, Ankur Bansal, Yangyang Shi, Saurabh Adya, Ming Sun, Florian Metze, Ahmed Aly",
+    "publish_date": "2026-12-23",
+    "arxiv_url": "http://arxiv.org/abs/2612.38166",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 2,
+    "score": 28,
+    "paper_id": "arxiv:2612.38166",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.27322": {
+    "arxiv_id": "2612.27322",
+    "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+    "abstract": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and Italian serving as pivot languages. We release the training data, intermediate checkpoints, and comprehensive documentation. MinervaE features a bi-pivot tokenizer optimized for Italian morphology and tokenization efficiency, and a three-stage pretraining strategy that progressively improves data quality. The model achieves strong general performance and leading results on Italian linguistic and cultural benchmarks. MinervaE offers an open, reproducible case study of large-scale multilingual training with dual pivot languages.",
+    "authors": "Luca Moroni, Raffaele Pisano, Bruno Francesco Nocera, Luca Gioffré, Marina Iuliana Aur, Elena Marafatto, Alberte Fernández-Castro, Francesco Ortame, Roberto Navigli",
+    "publish_date": "2026-12-16",
+    "arxiv_url": "http://arxiv.org/abs/2612.27322",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 3,
+    "score": 27,
+    "paper_id": "arxiv:2612.27322",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.40950": {
+    "arxiv_id": "2612.40950",
+    "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+    "abstract": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightweight policy that dynamically adjusts the contribution of real-world data during training. Guided by a validation-based reward, this policy closes the loop between model performance and data utilization, enabling the transfer process to adapt to the model's evolving learning needs. Compared to state-of-the-art methods, our approach reduces the end-point error (EPE) in world-coordinate tracking by 47.6% on real-world Stereo4D videos and 12.1% on WorldTrack, while also achieving competitive performance in camera pose estimation for dynamic scenes and 3D reconstruction of static scenes. The project page is available at https://zhengxunzhi.github.io/sift4d/.",
+    "authors": "Xunzhi Zheng, Dan Xu",
+    "publish_date": "2026-12-24",
+    "arxiv_url": "http://arxiv.org/abs/2612.40950",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 4,
+    "score": 26,
+    "paper_id": "arxiv:2612.40950",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.32646": {
+    "arxiv_id": "2612.32646",
+    "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+    "abstract": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answer pairs. With it, we build EgoDays, a benchmark that follows five profiles for 28 days each and contains 1,000 questions. Experiments show that the best memory method reaches only 43.4% accuracy, versus 77.7% with the evidence frames given. Further analysis reveals that memory methods struggle to identify the right day among many similar ones, even when relevant evidence is retained. We hope EgoSandbox and EgoDays open a path toward assistants that remember not only what happens every day, but also what makes each day different.",
+    "authors": "Juhyun Park, Hyunjun Jang, Seungwon Lim, Sunghwan Kim, Junhee Cho, Dongwook Choi, Minseok Kang, Dongha Lee, Jinyoung Yeo",
+    "publish_date": "2026-12-19",
+    "arxiv_url": "http://arxiv.org/abs/2612.32646",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 5,
+    "score": 25,
+    "paper_id": "arxiv:2612.32646",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.40707": {
+    "arxiv_id": "2612.40707",
+    "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+    "abstract": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate $14$ solver models across $30$ benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy tasks where most models score above 81% and ranking reliability drops near zero. BenchSage instead achieves the highest task discrimination, split-half reliability, and LLM-judged validity. Inspecting solver trajectories on the BenchSage benchmarks further reveals where agents fail. On Coding, agents often stop as soon as existing tests pass, so their changes fail on edge cases or break existing functionality. On Scientific Discovery, scripts run cleanly, yet agents fail silently when they skip data cleaning or state conclusions that contradict their own output. We hope BenchSage makes it practical to build reliable benchmarks on demand and identify where agents fall short as they move into new domains.",
+    "authors": "Yixuan Tang, Yi Yang",
+    "publish_date": "2026-12-24",
+    "arxiv_url": "http://arxiv.org/abs/2612.40707",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 6,
+    "score": 24,
+    "paper_id": "arxiv:2612.40707",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.40750": {
+    "arxiv_id": "2612.40750",
+    "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+    "abstract": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space $O(N)$ latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space $\\mathcal{U}$ from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage $3.14\\times$ (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by $+7.59$ dB. It speeds video up to $4.12\\times$ on NPU (and across all 3D routes on A800) with native compositing.",
+    "authors": "Zihao He, Songhua Liu",
+    "publish_date": "2026-12-24",
+    "arxiv_url": "http://arxiv.org/abs/2612.40750",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 8,
+    "score": 22,
+    "paper_id": "arxiv:2612.40750",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.37545": {
+    "arxiv_id": "2612.37545",
+    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "abstract": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about $2\\times10^{21}$ FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. We describe the full recipe: the training mixtures, what each stage cost, and the role of each component.",
+    "authors": "Andrea Miele, Riccardo Tripodi, Robin Faro, Kimon Protopapas, Aurelien Lucchi, Ilija Bogunovic",
+    "publish_date": "2026-12-22",
+    "arxiv_url": "http://arxiv.org/abs/2612.37545",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 9,
+    "score": 21,
+    "paper_id": "arxiv:2612.37545",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.27098": {
+    "arxiv_id": "2612.27098",
+    "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+    "abstract": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging framework. Skydive Duo couples a frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, latent bridging answers unseen spoken queries, composes frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a 100% frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when differentiable latent bridging can grow specialist organs around drift-free anchors.",
+    "authors": "Qize Yu, Ziteng Cui, Yue Chen, Hongming Chen, Haojun Zhang, Duyu Chen, Jiarui Lu, Wenxuan Song, Yan Qin, Minghua He, Zetian Song, Yuran Wang, Jade Yang, Bowen Ping, Zeyu Zhu, Xianming Liu, Haoang Li, Xiaofan Li, Ping Luo, Zijian Wang, Yi Zou, Shuchang Zhou",
+    "publish_date": "2026-12-16",
+    "arxiv_url": "http://arxiv.org/abs/2612.27098",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 10,
+    "score": 20,
+    "paper_id": "arxiv:2612.27098",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.41334": {
+    "arxiv_id": "2612.41334",
+    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "abstract": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged.",
+    "authors": "Xinyuan Xie, Zheng Yu, Ruijie Zhang, Yibo Feng, Peizheng Yuan, Yexing Zhang, Xinfei Deng, Shuncai Wang, Liang Zhang, Tian Ding, Xiang Li, Bingyi Jing, Benyou Wang",
+    "publish_date": "2026-12-24",
+    "arxiv_url": "http://arxiv.org/abs/2612.41334",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 11,
+    "score": 19,
+    "paper_id": "arxiv:2612.41334",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.37753": {
+    "arxiv_id": "2612.37753",
+    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+    "abstract": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two mechanisms carry a creator's decisions from brief to film. Skill-to-Workflow Planning turns the brief into a storyboard for review, an execution contract with frozen prompts, and checks for the output. Approval-Bound Execution lets a media call run only if it matches the plan version that a person approved. In two paired Seedance 2.5 examples, the planned films meet 16 of 16 brief criteria and direct generations meet 11 of 16. Only the planned films show the pursuit across cuts and the camera entering a noodle bar. The same records also locate a failure. At 12.75 s, the chase film cuts within a camera move that the plan and the request both specify as continuous.",
+    "authors": "Minghui Guo, Linghao Liu, Meng Luo, Bobo Li, Hao Fei",
+    "publish_date": "2026-12-22",
+    "arxiv_url": "http://arxiv.org/abs/2612.37753",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 12,
+    "score": 18,
+    "paper_id": "arxiv:2612.37753",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.40423": {
+    "arxiv_id": "2612.40423",
+    "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+    "abstract": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them. JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and returns one verdict per junction, stating where the scan cannot decide. To measure the effect we build TWJ: thin-walled parts with ground-truth junctions, a virtual scanner, and validated junction metrics. In paired tests fixed in advance, JunctionAgent makes 65% fewer junction errors than a frontier coding agent on 112 test parts (615 to 217) and raises the share of models with no junction error from 75% to 86%, at similar run time; existing reconstruction methods reach about 1%. The gain replicates on new parts and on nine part families written after the method was frozen. Controls separate the ingredients: generic measurement tools bring no detectable gain, the review removes the errors, and the evidence saves a quarter of the run time of an agent that reviews on its own. What such an agent lacks at junctions is neither skill nor tools, but a pointer to where its feedback is blind.",
+    "authors": "Shaocong Dong, Xiangjun Gao, Lihe Ding, Ping Yin, Dan Xu",
+    "publish_date": "2026-12-24",
+    "arxiv_url": "http://arxiv.org/abs/2612.40423",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 13,
+    "score": 17,
+    "paper_id": "arxiv:2612.40423",
+    "source": "arxiv",
+    "venue": ""
+  },
+  "arxiv:2612.40471": {
+    "arxiv_id": "2612.40471",
+    "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+    "abstract": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first frame, and a hand/object identity marker, enabling joint prediction of future RGB videos and aligned geometric states with built-in temporal correspondence. A lightweight post-processing stage further recovers structured interaction parameters, including rigid object motion and MANO hand parameters. Extensive experiments show that HOI-World improves contact consistency and reduces interpenetration over prior HOI motion generators. Starting from the same first frame, different prompts lead to different futures in both video and 3D.",
+    "authors": "Shaocong Dong, Lihe Ding, Feiyu Yao, Chenxiao Yang, Li Yi, Dan Xu",
+    "publish_date": "2026-12-24",
+    "arxiv_url": "http://arxiv.org/abs/2612.40471",
+    "project_url": "",
+    "code_url": "",
+    "pwc_url": "",
+    "framework": "",
+    "matched_keywords": [],
+    "matched_categories": [
+      "HF-Hot"
+    ],
+    "hf_rank": 14,
+    "score": 16,
+    "paper_id": "arxiv:2612.40471",
     "source": "arxiv",
     "venue": ""
   }
